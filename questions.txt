@@ -1,0 +1,79 @@
+What is the capital of France?|paris
+
+Who developed Python?|guido van rossum
+
+Which planet is known as Red Planet?|mars
+
+Which language is used for AI most commonly?|python
+
+What is 5 + 7?|12
+
+Which company created Windows?|microsoft
+
+What does CPU stand for?|central processing unit
+
+Which country has Taj Mahal?|india
+
+What is the largest ocean?|pacific ocean
+
+Which symbol is used for comments in Python?|#
+
+Which programming language is known as the mother of all languages?|c
+
+What is the chemical symbol of Gold?|au
+
+Which planet has the highest number of moons?|saturn
+
+Who invented the World Wide Web?|tim berners lee
+
+Which data structure follows FIFO?|queue
+
+What does HTML stand for?|hyper text markup language
+
+Which country is known as Land of Rising Sun?|japan
+
+What is the largest desert in the world?|antarctica
+
+Who wrote Romeo and Juliet?|william shakespeare
+
+What is the square root of 625?|25
+
+Which company developed ChatGPT?|openai
+
+Which keyword is used to create a function in Python?|def
+
+What does CPU stand for?|central processing unit
+
+Which operator is used for exponent in Python?|**
+
+Which ocean is deepest?|pacific ocean
+
+What is the capital of Australia?|canberra
+
+What is the SI unit of force?|newton
+
+Which country gifted Statue of Liberty to USA?|france
+
+Which year did India gain independence?|1947
+
+Which method converts text into lowercase in Python?|lower
+
+What is the output of 10 // 3 in Python?|3
+
+Which loop runs until condition becomes false?|while
+
+Who discovered gravity?|isaac newton
+
+What does RAM stand for?|random access memory
+
+Which symbol starts a comment in Python?|#
+
+Which Python data type stores True or False?|boolean
+
+What is the smallest prime number?|2
+
+Which country has the largest population?|india
+
+What is the boiling point of water in celsius?|100
+
+Which operator checks equality in Python?|==
